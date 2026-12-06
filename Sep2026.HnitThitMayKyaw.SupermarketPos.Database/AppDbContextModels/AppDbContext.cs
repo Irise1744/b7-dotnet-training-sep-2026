@@ -2,7 +2,7 @@
 using System.Collections.Generic;
 using Microsoft.EntityFrameworkCore;
 
-namespace Sep2026.HnitThitMayKyaw.SupermarketPos.Database.EfAppDbContextModels;
+namespace Sep2026.HnitThitMayKyaw.SupermarketPos.Database.AppDbContextModels;
 
 public partial class AppDbContext : DbContext
 {
@@ -26,6 +26,10 @@ public partial class AppDbContext : DbContext
     public virtual DbSet<Sale> Sales { get; set; }
 
     public virtual DbSet<SaleItem> SaleItems { get; set; }
+
+    protected override void OnConfiguring(DbContextOptionsBuilder optionsBuilder)
+#warning To protect potentially sensitive information in your connection string, you should move it out of source code. You can avoid scaffolding the connection string by using the Name= syntax to read it from configuration - see https://go.microsoft.com/fwlink/?linkid=2131148. For more guidance on storing connection strings, see https://go.microsoft.com/fwlink/?LinkId=723263.
+        => optionsBuilder.UseSqlServer("Server=.;Database=Sep2026.SupermarketPos;User ID=sa;Password=sasa@123;TrustServerCertificate=True;");
 
     protected override void OnModelCreating(ModelBuilder modelBuilder)
     {

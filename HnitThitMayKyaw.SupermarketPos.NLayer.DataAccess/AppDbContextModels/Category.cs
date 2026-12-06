@@ -1,7 +1,7 @@
 ﻿using System;
 using System.Collections.Generic;
 
-namespace Sep2026.HnitThitMayKyaw.SupermarketPos.Database.EfAppDbContextModels;
+namespace HnitThitMayKyaw.SupermarketPos.NLayer.DataAccess.AppDbContextModels;
 
 public partial class Category
 {

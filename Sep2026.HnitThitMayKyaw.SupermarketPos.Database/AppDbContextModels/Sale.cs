@@ -1,7 +1,7 @@
 ﻿using System;
 using System.Collections.Generic;
 
-namespace Sep2026.HnitThitMayKyaw.SupermarketPos.Database.EfAppDbContextModels;
+namespace Sep2026.HnitThitMayKyaw.SupermarketPos.Database.AppDbContextModels;
 
 public partial class Sale
 {

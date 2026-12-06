@@ -1,6 +1,6 @@
 using Microsoft.AspNetCore.Http;
 using Microsoft.AspNetCore.Mvc;
-using Sep2026.HnitThitMayKyaw.SupermarketPos.Database.EfAppDbContextModels;
+using Sep2026.HnitThitMayKyaw.SupermarketPos.Database.AppDbContextModels;
 using Sep2026.HnitThitMayKyaw.SupermarketPos.WebApi.Models;
 
 namespace Sep2026.HnitThitMayKyaw.SupermarketPos.WebApi.Controllers
